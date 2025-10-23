@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Primeiros passos em DOM</title>
+    <style>
+      body {
+        background: rgb(57, 161, 236);
+        color: white;
+        font: normal 18pt Arial;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Iniciando os estudos com DOM</h1>
+    <p>Aqui vai o resultado</p>
+    <p>Aprendendo usar <strong>DOM</strong> em Javascript</p>
+    <div id="msg">Clique em mim</div>
+    <!--posso utilizar id, name, class na div-->
+    <script>
+      var corpo = window.document.body;
+      //var p1 = window.document.getElementsByTagName("p")[0];
+      //var d = window.document.getElementById("msg");
+      //d.style.background = "orange";
+      //d.innerText = "Clique agora!";
+      //window.document.getElementById("msg").innerText = "Ultima Chance!!";
+      var d = window.document.querySelector("div#msg"); // # = id , . = class;
+      //d.style.color = "red"; cor da letra;
+      d.style.background = "purple"; //muda a cor de fundo;
+      //var d = window.document.getElementsByName("msg")[0];// no name tem que colocar [0] porque o get está no plural.
+      // OBS. o [0] indica a posição seja do p = paragrafo e da div. 0 = o primeiro paragrafo e primeira div, 1 = é o segundo.
+    </script>
+  </body>
+</html>

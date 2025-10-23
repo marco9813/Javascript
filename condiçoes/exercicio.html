@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>IMIGRACAO</title>
+    <style>
+      div#res {
+        font: normal 15pt comic;
+        background: rgb(190, 177, 177);
+        width: 200px;
+      }
+      body {
+        background: rgb(251, 244, 244);
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Imigração</h1>
+    Digite seu pais: <input type="text" name="txtp" id="txtp" />
+    <input type="button" value="OK" onclick="analisar()" />
+    <div id="res"></div>
+    <script>
+      function analisar() {
+        var txp = window.document.getElementById("txtp");
+        var res = window.document.querySelector("div#res");
+        var pais = txp.value;
+        res.innerHTML = `<p>Aqui em baixo está a sua nacionalidade</p>`;
+        if (pais == "Brasil") {
+          res.innerHTML += `<p>Você é <strong>Brasileiro</strong></p>`;
+        } else {
+          res.innerHTML += `<p>Você é <strong>Estrangeiro</strong></p>`;
+        }
+      }
+    </script>
+  </body>
+</html>

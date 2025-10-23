@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Eventos DOM</title>
+    <style>
+      div#area {
+        font: normal 18pt Georgia;
+        background: black;
+        color: gold;
+        width: 200px;
+        height: 200px;
+        line-height: 200px;
+        text-align: center;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="area">Iniciar</div>
+    <script>
+      var a = window.document.getElementById("area");
+      a.addEventListener("click", clicar);
+      a.addEventListener("mouseenter", entrar);
+      a.addEventListener("mouseout", sair);
+      function clicar() {
+        a.innerText = "Jogando";
+        a.style.background = "silver";
+      }
+      function entrar() {
+        a.innerText = "Começar";
+      }
+      function sair() {
+        a.innerText = "Saiu";
+        a.style.background = "black";
+      }
+    </script>
+  </body>
+</html>

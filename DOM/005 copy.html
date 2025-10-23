@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Meu programa</title>
+    <style>
+      body {
+        background: rgb(243, 67, 243);
+        color: white;
+        font: normal 18pt Arial;
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Bem Vindo ao programa</h1>
+    <p>Em breve Atualizações</p>
+    <p>Aprendendo a usar o <strong>DOM</strong> no Javascript</p>
+    <div id="msg">Clique Aqui</div>
+    <script>
+      var corpo = window.document.body;
+      var p1 = window.document.getElementsByTagName("p")[1];
+      var d = window.document.getElementById("msg");
+      //d.style.background = "green";
+      //d.style.color = "white";
+      //window.document.getElementById("msg").innerText = "Clique Agora";
+      var d = window.document.querySelector("div#msg");
+      d.style.background = "blue";
+      d.style.color = "green";
+      window.document.write(p1.innerHTML);
+    </script>
+  </body>
+</html>
